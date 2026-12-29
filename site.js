@@ -21,7 +21,7 @@ addEventListener("DOMContentLoaded", () => {
   clips.forEach(b => { b.dataset.off = calm.matches ? "1" : ""; b.onclick = () => { b.dataset.off = b.dataset.off ? "" : "1"; play(b); }; b.classList.toggle("off", calm.matches); eye.observe(b); });
   document.addEventListener("visibilitychange", () => clips.forEach(play));
   /* the cards next to the first phone light up when their moment comes */
-  const first = $(".stage video"), light = () => { const t = first.currentTime; $(".c1").classList.toggle("now", t > .3 && t < 4); $(".c2").classList.toggle("now", t > 5.6 && t < 8.6); };
+  const first = $(".stage video"), light = () => { const t = first.currentTime; $(".c1").classList.toggle("now", t > .4 && t < 2.9); $(".c2").classList.toggle("now", t >= 2.9 && t < 6.6); $(".c3").classList.toggle("now", t >= 7 && t < 11.2); $(".stage .phone").classList.toggle("hit", t > 3.25 && t < 4.4); };
   first.addEventListener("timeupdate", light);
   const ask = () => { asked = asked || requestAnimationFrame(draw); };
   addEventListener("scroll", ask, { passive: true }); addEventListener("resize", ask); draw();
