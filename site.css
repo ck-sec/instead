@@ -24,7 +24,7 @@ h1{font-size:clamp(42px,7.4vw,92px)}h2{font-size:clamp(34px,5vw,62px)}h3{font-we
 
 header.wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
 .logo{font-weight:900;font-size:30px;line-height:1;text-transform:uppercase;letter-spacing:-.03em;text-decoration:none;transform:rotate(-3deg);padding-top:6px}
-header .btn{min-height:46px;padding:4px 22px 0;font-size:17px}
+header .btn{min-height:46px;padding:4px 22px 0;font-size:17px}header .to{margin-left:auto;margin-right:22px;padding:12px 0;font-weight:750;font-size:17px;color:#0f5f70;text-underline-offset:4px}.btn.plan{background:#0f5f70;border-color:#0f5f70}
 
 .hero{position:relative;overflow:hidden}.hero main{padding-top:clamp(8px,2vh,24px)}
 .stage{position:relative;margin-top:clamp(18px,3vh,30px);height:calc(var(--pw)*2.04);width:100%;display:flex;justify-content:center}

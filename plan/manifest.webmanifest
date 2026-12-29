@@ -1,0 +1,29 @@
+{
+  "id": "/plan/",
+  "name": "Instead. Goal planner",
+  "short_name": "Instead plan",
+  "description": "Plan what you do instead of scrolling. Collect ideas, choose one goal and give it a place in your week. Free, works offline, and your goals stay on your device.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff3d6",
+  "theme_color": "#3f73b3",
+  "categories": [
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "../img/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
