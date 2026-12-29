@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-6fuWlTK4MApQbYMJnFpcwXxMBurvP5U/23uSw+//Q/I='; style-src 'unsafe-inline'; img-src 'self' data:; font-src data:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-PuAJT6C3rwNdfd3hI6ScyN4Xe7cl7qVFvzgTcpDa724='; style-src 'unsafe-inline'; img-src 'self' data:; font-src data:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <title>Goal planner. Instead.</title>
 <meta name="description" content="Plan what you do instead of scrolling. Collect ideas, choose one goal and give it a place in your week. Free, works offline, and your goals stay on your device.">
 <meta name="author" content="Christoph Kopka">
@@ -350,11 +350,13 @@ h1 { font-size: 27px; } [data-side="1"] h1 { font-size: clamp(30px, 3vw, 46px); 
 .fall { animation: fall 70s linear infinite; } @keyframes fall { from { transform: translate(60px, 0); } to { transform: translate(-60px, 1000px); } }
 @media (prefers-reduced-motion: reduce) { .fall { animation: none; } }
 
+/* how far you are: one line under the four steps */
+#bar ol { position: relative; width: fit-content; margin: 0 auto; } [data-side="1"] #bar ol { margin: 0; } #bar ol::before, #bar ol::after { content: ""; position: absolute; left: 6px; right: 6px; bottom: -12px; height: 6px; border-radius: 3px; background: var(--paper); opacity: .38; } #bar ol::after { opacity: 1; transform-origin: 0 50%; clip-path: inset(0 calc(100% - 100% * var(--way, 0)) 0 0 round 3px); transition: clip-path .7s cubic-bezier(.3,.7,.3,1); }
 /* the castle garden: leaves in the wind, trees that sway, windows that light up with every step */
 .win { transition: fill .9s; } .win.on { fill: #ffae2b; } .sway { transform-box: fill-box; transform-origin: 50% 100%; animation: sway var(--t) ease-in-out var(--d) infinite alternate; } @keyframes sway { from { transform: rotate(-1.1deg); } to { transform: rotate(1deg); } }
 #leaves { position: absolute; inset: 0; overflow: hidden; } #leaves i { position: absolute; left: 0; top: 0; width: var(--w); height: calc(var(--w) * .72); animation: leaf var(--t) linear var(--d) infinite; will-change: transform; } #leaves i.gust { animation: none; }
 #leaves b { display: block; width: 100%; height: 100%; background: var(--c); border-radius: 80% 8% 80% 40%; box-shadow: 0 0 0 1.2px var(--ink); animation: turn var(--r) ease-in-out infinite alternate; } @keyframes leaf { from { transform: translate(var(--x), -4vh); } to { transform: translate(calc(var(--x) - 62vw), 104vh); } } @keyframes turn { from { transform: translateX(-9px) rotate(-50deg); } to { transform: translateX(13px) rotate(75deg); } }
-@media (prefers-reduced-motion: reduce) { .sway, .win { animation: none; transition: none; } }
+@media (prefers-reduced-motion: reduce) { .sway, .win, #bar ol::after { animation: none; transition: none; } }
 #sky g{opacity:.16}.big{color:#fff3d6}</style>
 </head>
 <body>
@@ -1304,8 +1306,8 @@ const World = (() => {
 })();
 
 /* The world around the planner in the Instead look: a landscape, clouds, and the penguin from the app. It answers to the same calls as
-   the planner's own stage.js, so the screens don't know the difference. The flag on the path shows how far you are: at the bottom you
-   collect ideas, at the top you have reached the goal. The landscapes are drawn in worlds.js, the penguin never is: he comes from tools/art and tools/plan/art. */
+   the planner's own stage.js, so the screens don't know the difference. A line under the four steps shows how far you are,
+   and the castle's windows light up on the way. The landscapes are drawn in worlds.js, the penguin never is: he comes from tools/art and tools/plan/art. */
 const RED = T.main;
 const Stage = (() => {
   const { min, max, round, abs } = Math, $ = s => document.querySelector(s), clamp = (v, a = 0, b = 1) => min(b, max(a, v)), root = document.documentElement;
@@ -1313,9 +1315,9 @@ const Stage = (() => {
   /* what he does on which screen, and how high the picture is when he stands 1 high */
   const POSE = { hello: "pwalk", scope: "tea", fish: "pwrite", juggle: "pdraw", flag: "joy", knit: "sticker", robot: "pwrite", chest: "mat", clock: "stretch", mug: "tea", stack: "mat", phone: "sticker", read: "pread", trophy: "joy", wave: "pwalk", sleep: "sleep", slip: "lie", skill: "pwrite", draw: "pdraw" };
   const HIGH = { pwalk: 1.04, tea: .86, pwrite: .98, pdraw: 1, joy: 1.17, sticker: .9, mat: 1, stretch: 1.03, pread: .7, sleep: .52, lie: .4 };
-  /* how far up the path each screen is */
-  const WAY = { hello: .07, areas: .1, area: .14, grid: .34, choose: .42, instead: .48, aim: .54, fixed: .6, when: .66, cue: .72, week: .8, ready: .88, tick: .84, closer: .87, well: .9, dropped: .92, change: .94, year: .96, today: .8, over: .97, reached: 1 };
-  let geo = {}, kind = "poster", need = 0, cur = "", hill, me, flag, path, len = 0, at = 0, to = 0, last = .07, raf = 0; const pos = { x: 0, y: 0, fx: 1 };
+  /* how far along the line each screen is: a quarter for each of the four steps. The areas count one by one */
+  const WAY = { areas: .02, grid: .23, choose: .29, instead: .33, over: .33, aim: .4, reached: .47, fixed: .54, when: .6, cue: .66, week: .71, ready: .75, today: .75, tick: .8, closer: .85, slip: .85, well: .9, dropped: .92, change: .94, year: .97 };
+  let geo = {}, kind = "poster", need = 0, cur = "", hill, me, last = 0; const pos = { x: 0, y: 0, fx: 1 };
 
   /* where the box is and how high it may be: the same rules as in the planner's own stage */
   function layout(k = kind, high = need) {
@@ -1348,9 +1350,9 @@ const Stage = (() => {
   function gust() { if (!view.trees || calm.matches || !document.body.animate) return; const { W, ground } = geo; for (let i = 0; i < (W < 700 ? 9 : 16); i++) { const e = leaf(i + 40), y = ground * (.15 + .8 * Math.random()), far = W + 160; e.className = "gust"; $("#leaves").append(e); e.animate([{ transform: `translate(${W + 60 + 260 * Math.random()}px, ${round(y)}px) rotate(0)` }, { transform: `translate(${W - far * .55}px, ${round(y - 70 + 60 * Math.random())}px) rotate(-260deg)`, offset: .55 }, { transform: `translate(-80px, ${round(y + 60)}px) rotate(-520deg)` }], { duration: 1500 + 900 * Math.random(), easing: "cubic-bezier(.3,.1,.5,1)" }).onfinish = () => e.remove(); }
     document.querySelectorAll(".sway").forEach((e, i) => e.animate([{ rotate: "0deg" }, { rotate: `${-2.4 - (i % 3) * .5}deg`, offset: .35 }, { rotate: ".7deg", offset: .75 }, { rotate: "0deg" }], { duration: 1700, delay: i * 40, easing: "ease-in-out" })); }
   function build() {
-    $("#land").innerHTML = `<svg id="sky"></svg><svg id="hill" viewBox="0 0 1600 1000" preserveAspectRatio="none">${view.back}<path class="way" d="${view.way}" fill="none" stroke="${view.dots}" stroke-width="5.5" stroke-linecap="round" stroke-dasharray=".1 17"/><g id="flag"><path d="M0 0V-92M4 -92C28 -104 44 -78 72 -90V-44C44 -32 28 -58 4 -46Z" fill="${T.sky}" stroke="${T.sky}" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0V-92" stroke="${T.flag}" stroke-width="8" stroke-linecap="round"/><path d="M4 -92C28 -104 44 -78 72 -90V-44C44 -32 28 -58 4 -46Z" fill="${T.flag}"/><circle r="11" fill="${T.sky}" stroke="${T.flag}" stroke-width="6"/></g></svg>${view.trees ? `<svg id="trees" viewBox="0 0 1600 1000" preserveAspectRatio="none">${view.trees}</svg><div id="leaves"></div>` : ""}<svg id="front"></svg>`;
+    $("#land").innerHTML = `<svg id="sky"></svg><svg id="hill" viewBox="0 0 1600 1000" preserveAspectRatio="none">${view.back}${view.dots === "none" ? "" : `<path class="way" d="${view.way}" fill="none" stroke="${view.dots}" stroke-width="5.5" stroke-linecap="round" stroke-dasharray=".1 17"/>`}</svg>${view.trees ? `<svg id="trees" viewBox="0 0 1600 1000" preserveAspectRatio="none">${view.trees}</svg><div id="leaves"></div>` : ""}<svg id="front"></svg>`;
     wins = [...document.querySelectorAll("#hill .win")]; if (view.trees && !calm.matches) for (let i = 0; i < (innerWidth < 700 ? 12 : 26); i++) $("#leaves").append(leaf(i));
-    hill = $("#hill"); flag = $("#flag"); path = hill.querySelector(".way"); len = path.getTotalLength(); me = document.createElement("div"); me.id = "me"; $("#pen").append(me);
+    hill = $("#hill"); me = document.createElement("div"); me.id = "me"; $("#pen").append(me);
   }
   function resize() {
     const { W, H, side, zone, ground, size, k } = geo, z = zone[1] - zone[0], poster = k === "poster";
@@ -1364,15 +1366,12 @@ const Stage = (() => {
     const g = ground - (side ? 10 : 5), a = side ? 26 : 7; let d = `M-10 ${H + 20}V${g + a}`; const n = side ? 5 : 3; for (let i = 0; i < n; i++) { const w = (W + 20) / n, x = -10 + i * w; d += `C${f1(x + w * .35)} ${f1(g + a - a * 1.2 * (i % 2 ? .2 : 1))} ${f1(x + w * .65)} ${f1(g + a - a * 1.2 * (i % 2 ? .2 : 1))} ${f1(x + w)} ${g + a}`; } d += `V${H + 20}Z`;
     $("#front").innerHTML = `<path d="${d}" fill="${T.dark}"/>${view.front ? `<g transform="translate(${f1(cx - 800 * sx)} ${f1(ground + (side ? 30 : 12) - 1000 * s)}) scale(${sx.toFixed(4)} ${s.toFixed(4)})">${view.front}</g>` : ""}`;
     pos.x = side ? zone[0] + z * (poster ? .3 : .34) : W * (geo.tab ? .3 : .25); pos.y = ground + (side ? 8 : 3); stand();
-    /* on a narrow phone the path begins outside the screen: the flag starts where it can be seen */
-    const box = hill.getBoundingClientRect(); geo.first = 0; if (!side) for (let p = 0; p < .4; p += .01) { const x = box.left + path.getPointAtLength(len * p).x * sx; if (x > W * .5 && x < W - 58 && p >= last - .01) { geo.first = p; break; } }
     climb();
   }
   function stand() { const n = POSE[cur] || "pwalk", { size, zone, side, W } = geo, p = ART[n]; let h = size * HIGH[n], w = h * p.w / p.h; const most = side ? (zone[1] - zone[0]) * .66 : W * .46; if (w > most) { h *= most / w; w = most; } const x = clamp(pos.x - w / 2, side ? zone[0] + 6 : 10, geo.W - w - 10); me.style.cssText = `left:${f1(x)}px;top:${f1(pos.y - h)}px;width:${f1(w)}px;height:${f1(h)}px`; if (me.dataset.n !== n) { me.dataset.n = n; me.innerHTML = drawn(n); } }
-  /* the flag goes along the path to where this screen is */
-  function plant(p) { at = p; const n = round(wins.length * clamp((p - .04) / .92)); wins.forEach((e, i) => e.classList.toggle("on", i < n)); const q = path.getPointAtLength(len * p), k = (geo.side ? 1 : 1.75) * clamp(620 / (geo.ground - 60), .75, 1.6) * (geo.side ? 1.1 : .62); flag.setAttribute("transform", `translate(${f1(q.x)} ${f1(q.y)}) scale(${f1(k * pos.fx * 100) / 100} ${f1(k * 100) / 100})`); }
-  function climb() { const s = document.body.dataset.at || "hello"; if (s in WAY) last = WAY[s]; to = max(clamp(last), geo.first || 0); if (calm.matches) return plant(to); if (!raf) raf = requestAnimationFrame(step); }
-  function step() { raf = 0; const d = to - at; if (abs(d) < .0008) return plant(to); plant(at + d * .055); raf = requestAnimationFrame(step); }
+  /* how far you are */
+  function climb() { const s = document.body.dataset.at || "hello"; if (s === "area") { try { last = .03 + .19 * (V.area + 1) / 8; } catch { last = .03; } } else if (s in WAY) last = WAY[s]; else if (s === "hello") last = 0;
+    root.style.setProperty("--way", last); const n = round(wins.length * clamp(last * 1.08)); wins.forEach((e, i) => e.classList.toggle("on", i < n)); }
 
   const again = c => { if (calm.matches) return; me.classList.remove("come", "hop"); void me.offsetWidth; me.classList.add(c); };
   const show = name => { const old = me.dataset.n; cur = name; resize(); if (old !== me.dataset.n) again("come"); if (old) gust(); };
@@ -1482,7 +1481,7 @@ const STEPS = ["Collect", "Choose", "Week", "Look back"];
 const LENS = [10, 15, 20, 30, 45, 60], PRE = [["Work", [0, 1, 2, 3, 4], "09:00", 480], ["School", [0, 1, 2, 3, 4], "08:00", 360], ["Training", [1, 3], "18:00", 90], ["Family", [6], "12:00", 180]], CUES = ["the coffee is running", "I’ve brushed my teeth", "I sit on the train", "I get home", "dinner is over"], URGES = ["I get bored", "I’m stressed", "I sit down on the sofa", "I lie down in bed", "I’m out with friends"];
 const SC = {
   hello: { kind: "poster", scene: () => ["hello", { names: IDEAS }],
-    html: () => `<h1>One goal at a time.</h1><p class="lede">${Stage.geo.low ? "The app blocks the feed. Here you plan what comes instead." : "The app blocks the feed. Here you plan what comes instead. It’s free, it works offline, and your goals stay on this device."}</p>`,
+    html: () => `<h1>One goal at a time.</h1><p class="lede">${Stage.geo.low ? "For goals that need more than one line in the app. Free, and they stay on this device." : "In the app you just type what you want to do instead. This is for goals that need more than one line. It’s free, it works offline, and your goals stay on this device."}</p>`,
     foot: () => `<button class="btn go" data-a="go" data-k="areas" data-d="1">Start${chev(1)}</button>${!standalone() && !saved && platform() === "iphone" ? `<button class="btn" data-a="go" data-k="install">Install it first</button>` : `<button class="btn bare" data-a="paste">Bring in a plan</button>`}` },
 
   areas: { step: 1, why: "collect", scene: () => ["scope", {}],
