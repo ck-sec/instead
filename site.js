@@ -17,6 +17,8 @@ addEventListener("DOMContentLoaded", () => {
   const eye = new IntersectionObserver(l => l.forEach(e => { e.target.dataset.seen = e.isIntersecting ? "1" : ""; play(e.target); }), { threshold: .25 });
   clips.forEach(b => { b.dataset.off = calm.matches ? "1" : ""; b.onclick = () => { b.dataset.off = b.dataset.off ? "" : "1"; play(b); }; b.classList.toggle("off", calm.matches); eye.observe(b); });
   document.addEventListener("visibilitychange", () => clips.forEach(play));
+  /* on phones the three screens stand in a row that you swipe: the dots say which one you see */
+  const row = $(".three"), dots = all(".dots i"); row.addEventListener("scroll", () => { const n = Math.round(row.scrollLeft / Math.max(1, row.scrollWidth - row.clientWidth) * 2); dots.forEach((d, i) => d.classList.toggle("on", i === n)); }, { passive: true });
   /* the cards next to the first phone light up when their moment comes */
   const first = $(".stage video"), light = () => { const t = first.currentTime; $(".c1").classList.toggle("now", t > .4 && t < 2.9); $(".c2").classList.toggle("now", t >= 2.9 && t < 6.6); $(".c3").classList.toggle("now", t >= 7 && t < 11.2); $(".stage .phone").classList.toggle("hit", t > 3.25 && t < 4.4); };
   first.addEventListener("timeupdate", light);
