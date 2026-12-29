@@ -10,6 +10,8 @@ addEventListener("DOMContentLoaded", () => {
     /* up to an hour the room stays dry, after that night falls and the water rises */ day.classList.toggle("night", h > 1); sea.style.setProperty("--y", (h > 1 ? 45 - (h - 1.5) * 1.15 : 54 - h * 3.4) + "cqw"); posts.forEach(e => e.classList.toggle("on", h >= +e.dataset.at)); };
   hours.addEventListener("input", count); count();
   const draw = () => { asked = 0; const h = innerHeight, seen = e => { const b = e.getBoundingClientRect(); return b.top < h * .8 && b.bottom > 0; }; bar.classList.toggle("on", scrollY > h * .8 && !seen(get) && !seen(end)); };
+  /* on phones the room moves to the thing you picked */
+  all(".goal").forEach((g, i) => g.addEventListener("toggle", e => { if (e.newState === "open") $(".goals").style.setProperty("--c", parseFloat(all(".spot")[i].style.getPropertyValue("--px")) / 100); }));
   /* The clips in the phones only play while you can see them. A tap stops one. Whoever wants less motion sees still pictures and can start them. */
   const clips = all(".scr"), play = b => { const v = b.firstElementChild; if (b.dataset.off || document.hidden || !b.dataset.seen) v.pause(); else v.play().catch(() => {}); b.classList.toggle("off", !!b.dataset.off); };
   const eye = new IntersectionObserver(l => l.forEach(e => { e.target.dataset.seen = e.isIntersecting ? "1" : ""; play(e.target); }), { threshold: .25 });
