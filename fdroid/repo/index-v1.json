@@ -1,0 +1,106 @@
+{
+  "repo": {
+    "timestamp": 1798556356000,
+    "version": 20002,
+    "name": "Instead.",
+    "icon": "icon.png",
+    "address": "https://insteadblocker.com/fdroid/repo",
+    "description": "The free version of Instead, straight from the people who make it."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "antiFeatures": [
+        "NonFreeAssets"
+      ],
+      "authorName": "Christoph Kopka",
+      "categories": [
+        "Time"
+      ],
+      "suggestedVersionCode": "12",
+      "issueTracker": "https://github.com/ck-sec/instead/issues",
+      "license": "GPL-3.0-or-later",
+      "name": "Instead.",
+      "sourceCode": "https://github.com/ck-sec/instead",
+      "webSite": "https://insteadblocker.com",
+      "added": 1798556355000,
+      "packageName": "com.kopkascanvas.instead",
+      "lastUpdated": 1798556355000,
+      "localized": {
+        "en-US": {
+          "description": "Most app blockers only say no. Instead offers you something better to do.\n\nYou choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own goals: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n\u2022 One daily budget for the apps you choose, or block them completely\n\u2022 Asks \"How long?\" when you open one, and closes it after that\n\u2022 Your own fixed hours for each day of the week\n\u2022 A limit for the whole phone. Calls, messages, maps, clock and settings always open\n\u2022 The sea rises over the app before the time is up, so the end is no surprise\n\u2022 Your week from Monday to Sunday: put in work, training and your goals, and tick off what you did\n\u2022 A sign before bedtime, with the few things you want to do first\n\u2022 Shows what works for you in the morning, at midday, in the evening and at night\n\u2022 NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n\u2022 Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n\u2022 No internet permission: nothing can leave your phone\n\u2022 No account, no ads, no subscription\n\u2022 It can't read your screen\n\u2022 The code is open under the GNU GPL 3\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. That is also why it can't block single websites or only a part of an app.\n\nYour goals can come from the free goal planner on kopkascanvas.com, or you write your own.\n",
+          "featureGraphic": "featureGraphic_LMaLzes6m7mqfjTYKAgKzoaHDRvQB_GZsEjCw8nSPD4=.png",
+          "icon": "icon_xgZHxC1NpENexdkERAKbd4jBq-TpBUlxBlw5iBDfE-k=.png",
+          "name": "Instead. (App blocker)",
+          "phoneScreenshots": [
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png"
+          ],
+          "summary": "Blocks the apps that eat your day and offers your own goals instead. Offline.",
+          "whatsNew": "\u2022 New: drag and drop in your week. Hold something, then move it to another day or part of the day\n\u2022 What you plan in the goal planner for the morning, midday or evening lands in the right place\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "com.kopkascanvas.instead": [
+      {
+        "added": 1798556355000,
+        "apkName": "com.kopkascanvas.instead_12.apk",
+        "hash": "b6fa77aa3176819079f6bf0b253ad33fd567b00fd21c00ccc002e30f400aa8a8",
+        "hashType": "sha256",
+        "minSdkVersion": 31,
+        "packageName": "com.kopkascanvas.instead",
+        "sig": "9d6fef81cd847022d12de6b55f773d9b",
+        "signer": "6588d7808d21199f0b526dfba09d3365991f6e91a75be3eefa506173e4bd889f",
+        "size": 352307,
+        "targetSdkVersion": 37,
+        "uses-permission": [
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.NFC",
+            null
+          ]
+        ],
+        "versionCode": 12,
+        "versionName": "0.11"
+      }
+    ]
+  }
+}
