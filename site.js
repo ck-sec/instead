@@ -1,20 +1,15 @@
-// The sea on the start page: how far somebody has scrolled decides how high it stands. Nothing is counted or sent.
+// The page works without this. It moves the slider's sea, and plays the clips. Nothing is counted or sent.
 document.documentElement.classList.add("js");
 addEventListener("DOMContentLoaded", () => {
   const $ = q => document.querySelector(q), all = q => [...document.querySelectorAll(q)];
-  const rise = $(".rise"), scene = $(".scene"), says = all(".say"), pens = all(".pen"), posts = all(".post"), min = $("#min"), what = $("#what"), bar = $(".bar"), get = $("#get"), end = $(".end");
-  const calm = matchMedia("(prefers-reduced-motion: reduce)"), mix = (p, a, b, from, to) => from + (to - from) * Math.min(1, Math.max(0, (p - a) / (b - a)));
+  const bar = $(".bar"), get = $("#get"), end = $(".end"), hours = $("#hours"), day = $(".day"), sea = $(".fl"), posts = all(".post"), calm = matchMedia("(prefers-reduced-motion: reduce)");
   let asked = 0;
-  const draw = () => {
-    asked = 0; const h = innerHeight, r = rise.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
-    const now = p < .18 ? 0 : p < .54 ? 1 : p < .79 ? 2 : 3, top = h < 620 ? .4 : .56, level = p < .51 ? mix(p, .03, .48, .24, top) : mix(p, .51, .62, top, .3), left = Math.ceil(mix(p, .05, .48, 30, 0)), sec = 300 - Math.round(mix(p, .82, 1, 0, 24));
-    scene.style.setProperty("--l", calm.matches ? [.24, .5, .3, .3][now] : level); scene.style.setProperty("--x", calm.matches ? 0 : `${p * 240}px`);
-    says.forEach((e, i) => e.classList.toggle("on", i === now)); pens.forEach((e, i) => e.classList.toggle("on", i === now));
-    posts.forEach(e => e.classList.toggle("on", p > e.dataset.at && p < .51));
-    min.textContent = now > 2 ? `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, 0)}` : left ? `${left} min left` : "Time\u2019s up"; what.textContent = now > 2 ? "Read ten pages" : "for the apps on your list";
-    const seen = e => { const b = e.getBoundingClientRect(); return b.top < h * .8 && b.bottom > 0; };
-    bar.classList.toggle("on", scrollY > h * .8 && !seen(get) && !seen(end));
-  };
+  /* hours a day, times 365, in full days of 24 hours */
+  const count = () => { const h = +hours.value, d = Math.floor(h * 365 / 24), whole = Math.floor(h), text = h === .5 ? "Half an hour" : h === 1 ? "One hour" : `${whole}${h % 1 ? "½" : ""} hours`;
+    hours.style.setProperty("--v", h); hours.setAttribute("aria-valuetext", `${text} a day`); $("#each").textContent = `${text} a day ${h <= 1 ? "is" : "are"}`; $("#days").textContent = `${d} days`;
+    /* up to an hour the room stays dry, after that night falls and the water rises */ day.classList.toggle("night", h > 1); sea.style.setProperty("--y", (h > 1 ? 45 - (h - 1.5) * 1.15 : 54 - h * 3.4) + "cqw"); posts.forEach(e => e.classList.toggle("on", h >= +e.dataset.at)); };
+  hours.addEventListener("input", count); count();
+  const draw = () => { asked = 0; const h = innerHeight, seen = e => { const b = e.getBoundingClientRect(); return b.top < h * .8 && b.bottom > 0; }; bar.classList.toggle("on", scrollY > h * .8 && !seen(get) && !seen(end)); };
   /* The clips in the phones only play while you can see them. A tap stops one. Whoever wants less motion sees still pictures and can start them. */
   const clips = all(".scr"), play = b => { const v = b.firstElementChild; if (b.dataset.off || document.hidden || !b.dataset.seen) v.pause(); else v.play().catch(() => {}); b.classList.toggle("off", !!b.dataset.off); };
   const eye = new IntersectionObserver(l => l.forEach(e => { e.target.dataset.seen = e.isIntersecting ? "1" : ""; play(e.target); }), { threshold: .25 });
