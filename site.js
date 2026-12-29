@@ -15,6 +15,14 @@ addEventListener("DOMContentLoaded", () => {
     const seen = e => { const b = e.getBoundingClientRect(); return b.top < h * .8 && b.bottom > 0; };
     bar.classList.toggle("on", scrollY > h * .8 && !seen(get) && !seen(end));
   };
+  /* The clips in the phones only play while you can see them. A tap stops one. Whoever wants less motion sees still pictures and can start them. */
+  const clips = all(".scr"), play = b => { const v = b.firstElementChild; if (b.dataset.off || document.hidden || !b.dataset.seen) v.pause(); else v.play().catch(() => {}); b.classList.toggle("off", !!b.dataset.off); };
+  const eye = new IntersectionObserver(l => l.forEach(e => { e.target.dataset.seen = e.isIntersecting ? "1" : ""; play(e.target); }), { threshold: .25 });
+  clips.forEach(b => { b.dataset.off = calm.matches ? "1" : ""; b.onclick = () => { b.dataset.off = b.dataset.off ? "" : "1"; play(b); }; b.classList.toggle("off", calm.matches); eye.observe(b); });
+  document.addEventListener("visibilitychange", () => clips.forEach(play));
+  /* the cards next to the first phone light up when their moment comes */
+  const first = $(".stage video"), light = () => { const t = first.currentTime; $(".c1").classList.toggle("now", t > .3 && t < 4); $(".c2").classList.toggle("now", t > 5.6 && t < 8.6); };
+  first.addEventListener("timeupdate", light);
   const ask = () => { asked = asked || requestAnimationFrame(draw); };
   addEventListener("scroll", ask, { passive: true }); addEventListener("resize", ask); draw();
 });
