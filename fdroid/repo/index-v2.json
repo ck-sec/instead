@@ -14,7 +14,7 @@
       }
     },
     "address": "https://insteadblocker.com/fdroid/repo",
-    "timestamp": 1798643889000,
+    "timestamp": 1798659856000,
     "categories": {
       "Time": {
         "name": {
@@ -26,11 +26,11 @@
   "packages": {
     "com.kopkascanvas.instead": {
       "metadata": {
-        "added": 1798643888000,
+        "added": 1798659854000,
         "categories": [
           "Time"
         ],
-        "lastUpdated": 1798643888000,
+        "lastUpdated": 1798659854000,
         "webSite": "https://insteadblocker.com",
         "featureGraphic": {
           "en-US": {
@@ -93,7 +93,7 @@
           "en-US": "Blocks the apps that eat your day and offers your own goals instead. Offline."
         },
         "description": {
-          "en-US": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n• One daily budget for the apps you choose, or block them completely\n• Asks \"How long?\" when you open one, and closes it after that\n• Your own fixed hours for each day of the week\n• A limit for the whole phone. Calls, messages, maps, clock and settings always open\n• The sea rises over the app before the time is up, so the end is no surprise\n• Your week from Monday to Sunday: put in work, training and your goals, and tick off what you did\n• A sign before bedtime, with the few things you want to do first\n• Shows what works for you in the morning, at midday, in the evening and at night\n• NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n• One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n• Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n• No internet permission: nothing can leave your phone\n• Free, with everything in it\n• No account, no ads, no subscription\n• It can't read your screen\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. That is also why it can't block single websites or only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n"
+          "en-US": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n• One daily budget for the apps you choose, or minutes of its own for each app, or block them completely\n• Asks \"How long?\" when you open one, and closes it after that\n• Your own fixed hours for each day of the week\n• A limit for the whole phone. Calls, messages, maps, clock and settings always open\n• The sea rises over the app before the time is up, so the end is no surprise\n• Your week from Monday to Sunday: put in work, training and your goals, and tick off what you did\n• A sign before bedtime, with the few things you want to do first\n• Shows what works for you in the morning, at midday, in the evening and at night\n• NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n• One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n• Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n• No internet permission: nothing can leave your phone\n• Free, with everything in it\n• No account, no ads, no subscription\n• It can't read your screen\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. That is also why it can't block single websites or only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n"
         },
         "icon": {
           "en-US": {
@@ -105,16 +105,16 @@
         "preferredSigner": "6588d7808d21199f0b526dfba09d3365991f6e91a75be3eefa506173e4bd889f"
       },
       "versions": {
-        "ef592f3f5dd88b6162d4541f5e57839cbebdf266ec85bfd89d96e08808523fb9": {
-          "added": 1798643888000,
+        "ab3a59d447512ed67cabc58211ef64ddab58d25d5732129cdddf3c8ec749b382": {
+          "added": 1798659854000,
           "file": {
-            "name": "/com.kopkascanvas.instead_23.apk",
-            "sha256": "ef592f3f5dd88b6162d4541f5e57839cbebdf266ec85bfd89d96e08808523fb9",
-            "size": 362235
+            "name": "/com.kopkascanvas.instead_24.apk",
+            "sha256": "ab3a59d447512ed67cabc58211ef64ddab58d25d5732129cdddf3c8ec749b382",
+            "size": 377019
           },
           "manifest": {
-            "versionName": "0.22",
-            "versionCode": 23,
+            "versionName": "0.23",
+            "versionCode": 24,
             "usesSdk": {
               "minSdkVersion": 31,
               "targetSdkVersion": 37
