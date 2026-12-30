@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Instead. (App blocker)</title>
-<meta name="description" content="Instead closes the apps that eat your day and starts one of your own goals, with a sticker on your book. For Android, without internet access.">
+<meta name="description" content="Instead closes the apps that eat your day and starts one of your own goals, with a sticker on your book. Free for Android, without internet access.">
 <link rel="canonical" href="https://insteadblocker.com/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://insteadblocker.com/">
-<meta property="og:title" content="Instead. (App blocker)"><meta property="og:description" content="Block the feed. Start your goal. An app blocker for Android that puts your own goal first.">
+<meta property="og:title" content="Instead. (App blocker)"><meta property="og:description" content="Block the feed. Start your goal. A free app blocker for Android that puts your own goal first.">
 <meta property="og:image" content="https://insteadblocker.com/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="img/icon-512.png" type="image/png"><link rel="apple-touch-icon" href="img/icon-180.png">
 <meta name="theme-color" content="#f8f0e3">
 <link rel="preload" href="fonts/grandstander-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=6"><script src="site.js?v=4"></script>
+<link rel="stylesheet" href="site.css?v=7"><script src="site.js?v=5"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the text</a>
@@ -22,8 +22,8 @@
   <main id="main" class="wrap mid">
     <h1>Block the feed.<br>Start your goal.</h1>
     <p class="lede">Put a small sticker on your book. Touch it with your phone, and your ten pages start.</p>
-    <div class="btns"><a class="btn" href="#get">Coming to Google Play</a><a class="btn line" href="#how">See how it works</a></div>
-    <p>For Android. €4.99 once, no subscription.</p>
+    <div class="btns"><a class="btn" href="#get">Get it for Android</a><a class="btn line" href="#how">See how it works</a></div>
+    <p>Free, for Android. No ads, no subscription.</p>
   </main>
   <div class="stage">
     <div class="phone"><div class="case"><button class="scr" type="button" aria-label="The app in motion: the penguin reads and asks “Read ten pages?”, the phone touches the book, the timer runs down, the penguin jumps, “You did it instead”. Pause or play"><video muted loop playsinline preload="none" width="660" height="1466" poster="clip/hero.webp" aria-hidden="true" tabindex="-1"><source src="clip/hero.mp4" type="video/mp4"><source src="clip/hero.webm" type="video/webm"></video></button></div></div>
@@ -98,8 +98,10 @@
 <section class="pad on-blue" id="get"><div class="wrap">
   <div class="mid"><h2>Get Instead</h2><p class="lede">For phones with Android 12 or newer.</p></div>
   <div class="get">
-    <div class="box full one"><div><h3>Google Play</h3><p>€4.99, paid once. No subscription, no ads, and updates come by themselves.</p><span class="soon">Coming soon</span></div></div>
+    <div class="box full"><div><h3>Download it</h3><p>Free, with everything in it. Open this page on your phone, download the file and tap it.</p><a class="btn" href="fdroid/repo/com.kopkascanvas.instead_21.apk" download="Instead-0.20.apk">Download Instead</a><small>Version 0.20, less than 1 MB</small><a href="#install">How to install it</a></div><div class="qr"><img src="img/qr.svg" alt="QR code for this page" width="150" height="150">Scan it with your phone</div></div>
+    <div class="box"><h3>With updates</h3><p>Do you use the <a href="https://f-droid.org">F-Droid</a> app? Add our source once, and it brings you every new version.</p><a class="btn line" href="https://fdroid.link/#https://insteadblocker.com/fdroid/repo?fingerprint=B17F971CF5670660F8244BE6A4AF35BB6100E56C4195DB7A6F6F4F0B4C0BFFF2">Add it to F-Droid</a></div>
   </div>
+  
 </div></section>
 
 <section class="pad"><div class="wrap">
@@ -107,17 +109,19 @@
   <div class="qs">
     <details><summary>Does it really block apps?</summary><p>Yes. When the time is up, the blocker steps in front of the app until tomorrow. You can take five more minutes, or change your rules by holding a button for five seconds. It should help you, not lock you out of your own phone.</p></details>
     <details><summary>Do I need an NFC sticker?</summary><p>No, every goal also starts with a tap on the screen. But a sticker gets you up and over to the thing itself. You get plain NFC stickers cheaply online, write on them what they’re for, and most Android phones can read them. The screen has to be unlocked when you touch it.</p></details>
-    <details><summary>What does it cost?</summary><p>€4.99, once. There is no subscription, there are no ads, and nothing costs extra inside the app.</p></details>
+    <details><summary>What does it cost?</summary><p>Nothing. You get the whole app for free. There are no ads, there is no subscription, and nothing costs extra inside the app.</p></details>
+    <details id="install"><summary>How do I install it?</summary><ol><li>Download the file on your phone and tap it. Android warns you, because the app doesn’t come from a store. Allow your browser to install apps, go back and tap Install.</li><li>Open Instead. It shows you which switches to turn on.</li><li>Is a switch greyed out? Open the app info of Instead, tap ⋮ at the top and choose “Allow restricted settings”. Then try the switch again.</li></ol></details>
+    <details><summary>How do I get updates?</summary><p>The app has no internet access, so it can’t look for them itself. F-Droid does it for you, or you download the new file here and install it over the old one. Your goals and settings stay.</p></details>
     <details><summary>Can it see what I do on my phone?</summary><p>It sees which app is open and for how long, because it has to count the time. It can’t read what is on your screen, so it can’t block single websites either, only whole apps.</p></details>
     <details><summary>Where do my goals come from?</summary><p>You type them into the app, one line each. That’s all it needs. For a bigger goal there is also a free <a href="plan/">goal planner</a>, and it sends your plan to the app with one tap.</p></details>
   </div>
 </div></section>
 
 <div class="end">
-  <div class="mid wrap"><h2>Do your own thing</h2><p class="lede">The feed is still there tomorrow.</p><div class="btns on-blue" style="background:none"><a class="btn" href="#get">Coming to Google Play</a></div></div>
+  <div class="mid wrap"><h2>Do your own thing</h2><p class="lede">The feed is still there tomorrow.</p><div class="btns on-blue" style="background:none"><a class="btn" href="#get">Get it for Android</a></div></div>
   <div class="wave"><img src="img/wave.svg" alt="The penguin drinks tea on a rock under a great wave" width="1520" height="2688" loading="lazy"></div>
-  <footer><nav><a href="privacy/">Privacy</a><a href="plan/">Goal planner</a><a href="mailto:christoph@kopkascanvas.com">Contact</a></nav><div class="big" aria-hidden="true">Instead.</div><small>Made by <a href="https://kopkascanvas.com/">Christoph Kopka</a> in Vienna<br>© 2026 Christoph Kopka. All rights reserved.</small></footer>
+  <footer><nav><a href="privacy/">Privacy</a><a href="plan/">Goal planner</a><a href="mailto:christoph@kopkascanvas.com">Contact</a></nav><div class="big" aria-hidden="true">Instead.</div><small>Made by <a href="https://kopkascanvas.com/">Christoph Kopka</a> in Vienna<br>© 2026 Christoph Kopka</small></footer>
 </div>
-<div class="bar"><img src="img/icon-96.png" alt="" width="44" height="44"><div><b>Instead.</b><small>Coming to Google Play</small></div><a class="btn" href="#get">Get it</a></div>
+<div class="bar"><img src="img/icon-96.png" alt="" width="44" height="44"><div><b>Instead.</b><small>Free, for Android</small></div><a class="btn" href="#get">Get it</a></div>
 </body>
 </html>

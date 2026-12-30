@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-PuAJT6C3rwNdfd3hI6ScyN4Xe7cl7qVFvzgTcpDa724='; style-src 'unsafe-inline'; img-src 'self' data:; font-src data:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-D1VUqYae4u3ZsJXuwZGygk3ADCCAmoPVvsE9pM0cdHs='; style-src 'unsafe-inline'; img-src 'self' data:; font-src data:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <title>Goal planner. Instead.</title>
 <meta name="description" content="Plan what you do instead of scrolling. Collect ideas, choose one goal and give it a place in your week. Free, works offline, and your goals stay on your device.">
 <meta name="author" content="Christoph Kopka">
@@ -1247,7 +1247,7 @@ const World = (() => {
     return { back: hills(500, 110, 560, 5, T.c.hill) + hills(510, 60, 420, 12, T.c.hill2) + ginkgo(300, 500, .95) + ginkgo(520, 500, .7) + ginkgo(-420, 500, 1.05) + ginkgo(-760, 500, .8) + pine + ginkgo(1700, 500, 1) + tower + p("M-1600 512H3200V594H-1600Z", wall) + l(post, T.c.shade, 9) + p("M-1600 482H3200V516H-1600Z", roof) + l(tile, roof2, 6) + l("M-1600 517H3200M-1600 481H3200", roof2, 8) + p("M-1600 590H3200V1900H-1600Z", sand) + l(rake, R, 6) + gate + ring(660, 700, 86, 4) + rock(650, 704, 82, 96) + rock(726, 710, 40, 42) + pads(620, 708, 48, moss2) + ring(1420, 850, 110, 5) + lamp + rock(1430, 856, 104, 92) + pads(1384, 858, 66, moss2) + ring(-60, 760, 120, 6) + rock(-60, 766, 116, 128) + pads(-110, 770, 74, moss2) + step, way, dots: "none", big: 1 };
   }
 
-  /* Osaka Castle in the evening, after a print he sent as an example (its mood and colours, not its drawing): the castle from the corner, peach trees,
+  /* Osaka Castle in the evening, in the mood of Japanese woodblock prints: the castle from the corner, peach trees,
      pines and a winding path, everything with a thin dark outline. The flag goes up the path and then climbs the castle. */
   function dusk(T) {
     const { teal, teal2, line, wall, wall2, shade, peach, peach2, grass, grass2, sand, stone, stone2, light } = T.c, X = 900, Y0 = 575, K = .92, WIN = 'class="win"', OUT = `stroke="${line}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"`;
