@@ -1,4 +1,5 @@
-# People and search engines are welcome. AI agents and AI training are not.
+# People and search engines are welcome, and so are ChatGPT and Claude when somebody asks them about the app.
+# Other AI agents and AI training are not.
 # robots.txt is a request: honest bots follow it, others don't.
 
 User-agent: *
@@ -6,12 +7,6 @@ Content-Signal: search=yes, ai-train=no
 Allow: /
 
 # AI agents that open pages or act for somebody
-User-agent: ChatGPT-User
-User-agent: ChatGPT Agent
-User-agent: Operator
-User-agent: Claude-User
-User-agent: Claude-Agent
-User-agent: Claude-Code
 User-agent: Claude-Web
 User-agent: Perplexity-User
 User-agent: MistralAI-User
