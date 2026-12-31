@@ -14,7 +14,7 @@
       }
     },
     "address": "https://insteadblocker.com/fdroid/repo",
-    "timestamp": 1798659856000,
+    "timestamp": 1798718533000,
     "categories": {
       "Time": {
         "name": {
@@ -26,11 +26,11 @@
   "packages": {
     "com.kopkascanvas.instead": {
       "metadata": {
-        "added": 1798659854000,
+        "added": 1798718531000,
         "categories": [
           "Time"
         ],
-        "lastUpdated": 1798659854000,
+        "lastUpdated": 1798718531000,
         "webSite": "https://insteadblocker.com",
         "featureGraphic": {
           "en-US": {
@@ -44,13 +44,13 @@
             "en-US": [
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/1.png",
-                "sha256": "34469678309424d121bb5d5c473cbd694818fc79a642b25759200e45348ef402",
-                "size": 227150
+                "sha256": "9a1ed1b7c58841f36addb39739180a66c153fc2246fdf7a4facb1e504309f1cd",
+                "size": 223776
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/2.png",
-                "sha256": "409f447eddab6d0f6f0478266a9a49377e8d8c356ae8f06c53ddc101033d3b3b",
-                "size": 184773
+                "sha256": "7b27847c43edcc857675e0e1c394f3815e7d3410a0bc8f0fa569a2a97b404139",
+                "size": 187820
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/3.png",
@@ -59,28 +59,28 @@
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/4.png",
-                "sha256": "2f5bb49055a2dbc4fb3520d2476e881ee0df04f064133b992c8ddad20da99cad",
-                "size": 203518
+                "sha256": "51c22e7e2be9163bf00244d895f95f9cc449f887724226e6971a0342d65ed2fb",
+                "size": 246211
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/5.png",
-                "sha256": "38ad2a350f9d99c5ebd4032f960ef0e37f33f584198982fd4c1aadc51e6ba4f4",
-                "size": 207052
+                "sha256": "0e918f80ed38489e1a42915982c809020f2b4b39915baa9918098590a177c721",
+                "size": 181486
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/6.png",
-                "sha256": "9dad7b4bcd3b69a7c3236a729b13c2c44e9fb3974d48814d51af9431471652a2",
-                "size": 164391
+                "sha256": "f5a9c6b5a2189d6c39385674622a7765728321370ed9cdc9ea18a80164de85e2",
+                "size": 164696
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/7.png",
-                "sha256": "c9d2f2ac5793a5e4c7fec8b68346b1f63ddf162b1017b3eff0365ea8b4da6392",
-                "size": 175682
+                "sha256": "a29a932c6c52d73b3f526b61f6a26ece5d58d85e75fea7490b673bbcae8d9a82",
+                "size": 173155
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/8.png",
-                "sha256": "1c39a35ba84d178072f43c1b14c7def0d96e6d74b5bd045f7e044d614312a397",
-                "size": 262837
+                "sha256": "9049150822bbc4f8f2b87dab5c4b2f8e7f9035d124c737bf8a9712c22d433ca6",
+                "size": 292449
               }
             ]
           }
@@ -93,7 +93,7 @@
           "en-US": "Blocks the apps that eat your day and offers your own goals instead. Offline."
         },
         "description": {
-          "en-US": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n• One daily budget for the apps you choose, or minutes of its own for each app, or block them completely\n• Asks \"How long?\" when you open one, and closes it after that\n• Your own fixed hours for each day of the week\n• A limit for the whole phone. Calls, messages, maps, clock and settings always open\n• The sea rises over the app before the time is up, so the end is no surprise\n• Your week from Monday to Sunday: put in work, training and your goals, and tick off what you did\n• A sign before bedtime, with the few things you want to do first\n• Shows what works for you in the morning, at midday, in the evening and at night\n• NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n• One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n• Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n• No internet permission: nothing can leave your phone\n• Free, with everything in it\n• No account, no ads, no subscription\n• It can't read your screen\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. That is also why it can't block single websites or only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n"
+          "en-US": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n• One daily budget for the apps you choose, or minutes of its own for each app, or block them completely\n• Asks \"How long?\" when you open one, and closes it after that\n• Your own fixed hours for each day of the week\n• A limit for the whole phone. Calls, messages, maps, clock and settings always open\n• The sea rises over the app before the time is up, so the end is no surprise\n• Results over weeks and months, by area and by goal\n• A sign before bedtime, with the few things you want to do first\n• What a small thing adds up to in a year, each time it asks\n• NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n• One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n• Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n• No internet permission, no trackers: your data stays on your phone\n• Free, with everything in it\n• No account, no ads, no subscription\n• It can't read your screen\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. That is also why it can't block single websites or only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n"
         },
         "icon": {
           "en-US": {
@@ -105,16 +105,16 @@
         "preferredSigner": "6588d7808d21199f0b526dfba09d3365991f6e91a75be3eefa506173e4bd889f"
       },
       "versions": {
-        "ab3a59d447512ed67cabc58211ef64ddab58d25d5732129cdddf3c8ec749b382": {
-          "added": 1798659854000,
+        "cc0d893e842d5a5acf8910a6c0df9f8cd0ff2c8cb42976322ea7382c9377baf1": {
+          "added": 1798718531000,
           "file": {
-            "name": "/com.kopkascanvas.instead_24.apk",
-            "sha256": "ab3a59d447512ed67cabc58211ef64ddab58d25d5732129cdddf3c8ec749b382",
-            "size": 377019
+            "name": "/com.kopkascanvas.instead_25.apk",
+            "sha256": "cc0d893e842d5a5acf8910a6c0df9f8cd0ff2c8cb42976322ea7382c9377baf1",
+            "size": 360271
           },
           "manifest": {
-            "versionName": "0.23",
-            "versionCode": 24,
+            "versionName": "0.24",
+            "versionCode": 25,
             "usesSdk": {
               "minSdkVersion": 31,
               "targetSdkVersion": 37
