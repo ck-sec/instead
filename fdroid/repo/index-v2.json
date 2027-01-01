@@ -14,7 +14,7 @@
       }
     },
     "address": "https://insteadblocker.com/fdroid/repo",
-    "timestamp": 1798796953000,
+    "timestamp": 1798814575000,
     "categories": {
       "Time": {
         "name": {
@@ -26,11 +26,11 @@
   "packages": {
     "com.kopkascanvas.instead": {
       "metadata": {
-        "added": 1798796952000,
+        "added": 1798814573000,
         "categories": [
           "Time"
         ],
-        "lastUpdated": 1798796952000,
+        "lastUpdated": 1798814573000,
         "webSite": "https://insteadblocker.com",
         "featureGraphic": {
           "en-US": {
@@ -44,13 +44,13 @@
             "en-US": [
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/1.png",
-                "sha256": "9a1ed1b7c58841f36addb39739180a66c153fc2246fdf7a4facb1e504309f1cd",
-                "size": 223776
+                "sha256": "20b8f9a8577ed8ab7d69495b73447e9fa10623f12670d695380db3421d5b1dea",
+                "size": 224901
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/2.png",
-                "sha256": "7b27847c43edcc857675e0e1c394f3815e7d3410a0bc8f0fa569a2a97b404139",
-                "size": 187820
+                "sha256": "da7280c3efd7139967abcdea72b499dce9c2e40f1e159fa039e03f38b0c482ac",
+                "size": 190433
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/3.png",
@@ -59,28 +59,28 @@
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/4.png",
-                "sha256": "51c22e7e2be9163bf00244d895f95f9cc449f887724226e6971a0342d65ed2fb",
-                "size": 246211
+                "sha256": "c11d19f6abb7f64d78e51c6317eba5206649ce033033d5ff5d315ff9e615930a",
+                "size": 246222
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/5.png",
-                "sha256": "0e918f80ed38489e1a42915982c809020f2b4b39915baa9918098590a177c721",
-                "size": 181486
+                "sha256": "fa55a68ecaf0ab6fa428f24d32ed9be3ecd94733d7849070aef4e674fcf9fb79",
+                "size": 181568
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/6.png",
-                "sha256": "f5a9c6b5a2189d6c39385674622a7765728321370ed9cdc9ea18a80164de85e2",
-                "size": 164696
+                "sha256": "832a37558f0ebc6486e36d020dc504a3e1d3d3232e0367af6fab6a5f595b4d29",
+                "size": 165029
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/7.png",
-                "sha256": "a29a932c6c52d73b3f526b61f6a26ece5d58d85e75fea7490b673bbcae8d9a82",
-                "size": 173155
+                "sha256": "940c42c3f621a92a4a197a2a9e9a98cbb9232959fc41d000adc44a312db69649",
+                "size": 173190
               },
               {
                 "name": "/com.kopkascanvas.instead/en-US/phoneScreenshots/8.png",
-                "sha256": "9049150822bbc4f8f2b87dab5c4b2f8e7f9035d124c737bf8a9712c22d433ca6",
-                "size": 292449
+                "sha256": "da094d3283e85670df373aa83245168ba35eca7bc17864fd62037da2fee06afe",
+                "size": 292297
               }
             ]
           }
@@ -90,10 +90,18 @@
           "en-US": "Instead."
         },
         "summary": {
-          "en-US": "Blocks the apps that eat your day and offers your own goals instead. Offline."
+          "de-DE": "Blockiert die Apps, die deinen Tag fressen, und schlägt deine eigenen Ziele vor.",
+          "en-US": "Blocks the apps that eat your day and offers your own goals instead. Offline.",
+          "es-ES": "Bloquea las apps que se comen tu día y te propone tus propias metas.",
+          "fr-FR": "Bloque les applis qui dévorent ta journée et te propose tes propres objectifs.",
+          "pt-BR": "Bloqueia os apps que devoram o seu dia e sugere as suas próprias metas."
         },
         "description": {
-          "en-US": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n• One daily budget for the apps you choose, or minutes of its own for each app, or block them completely\n• Asks \"How long?\" when you open one, and closes it after that\n• Single websites too, if you switch that on: block one and keep the rest of your browser\n• Your own fixed hours for each day of the week\n• A limit for the whole phone. Calls, messages, maps, clock and settings always open\n• The sea rises over the app before the time is up, so the end is no surprise\n• Results over weeks and months, by area and by goal\n• A sign before bedtime, with the few things you want to do first\n• The first minutes after you wake up without your apps, or without the whole phone\n• What a small thing adds up to in a year, each time it asks\n• NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n• One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n• Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n• No internet permission, no trackers: your data stays on your phone\n• Free, with everything in it\n• No account, no ads, no subscription\n• It can't read your screen. Only if you want to block websites, it sees the address bar of your browser\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. Blocking single websites needs \"Accessibility\" as well. That is optional, off at first, and only works in browsers. It can't block only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n"
+          "de-DE": "Die meisten App-Blocker sagen nur Nein. Instead schlägt dir etwas Besseres vor.\n\nSchreib auf, was du lieber tun würdest, wähle die Apps, die deinen Tag fressen, und wie viel Zeit sie bekommen. Ist die Zeit um, kommt ein Pinguin dazwischen und schlägt dir eine deiner eigenen Ideen vor: zehn Seiten lesen, den Rücken dehnen, einen Freund anrufen. Die App merkt sich, was dich wirklich vom Handy wegbringt.\n\nWAS DIE APP KANN\n• Ein gemeinsames Tageslimit für die gewählten Apps, eigene Minuten für jede App oder ganz blockieren\n• Fragt „Wie lange?“, wenn du eine öffnest, und schließt sie danach\n• Auch einzelne Websites, wenn du das einschaltest: Eine blockieren, den Rest des Browsers behalten\n• Eigene feste Zeiten für jeden Wochentag\n• Ein Limit für das ganze Handy. Anrufe, Nachrichten, Karten, Uhr und Einstellungen gehen immer\n• Das Meer steigt über die App, bevor die Zeit um ist. So überrascht dich das Ende nicht\n• Ergebnisse über Wochen und Monate, nach Bereich und nach Ziel\n• Ein Zeichen vor der Schlafenszeit, mit den paar Dingen, die du vorher tun willst\n• Die ersten Minuten nach dem Aufstehen ohne deine Apps oder ganz ohne Handy\n• Was eine kleine Sache in einem Jahr ergibt, jedes Mal, wenn sie fragt\n• NFC-Sticker, wenn du magst: Kleb einen auf dein Buch oder deine Yogamatte, und eine Berührung startet die Aktivität\n• Noch ein Sticker dort, wo dein Handy lädt: Berühr ihn am Abend, und die gewählten Apps bleiben zu, bis du aufstehst\n• Lockerere Regeln gelten ab morgen. Wenn es nicht warten kann, halte einen Knopf fünf Sekunden lang\n\nPRIVAT\n• Keine Internet-Berechtigung, keine Tracker: Deine Daten bleiben auf deinem Handy\n• Kostenlos, mit allem drin\n• Kein Konto, keine Werbung, kein Abo\n• Sie kann deinen Bildschirm nicht lesen. Nur wenn du Websites blockieren willst, sieht sie die Adresszeile deines Browsers\n\nWAS SIE BRAUCHT\n„Zugriff auf Nutzungsdaten“, um zu sehen, welche App offen ist, und „Über anderen Apps einblenden“, um dazwischenzugehen. Für einzelne Websites braucht sie auch „Bedienungshilfen“. Das ist freiwillig, am Anfang aus und geht nur in Browsern. Nur einen Teil einer App kann sie nicht blockieren.\n\nDu willst mehr planen? Der kostenlose Planer auf insteadblocker.com/plan (auf Englisch) schickt deine Ziele in die App. Du brauchst ihn nicht.\n",
+          "en-US": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n• One daily budget for the apps you choose, or minutes of its own for each app, or block them completely\n• Asks \"How long?\" when you open one, and closes it after that\n• Single websites too, if you switch that on: block one and keep the rest of your browser\n• Your own fixed hours for each day of the week\n• A limit for the whole phone. Calls, messages, maps, clock and settings always open\n• The sea rises over the app before the time is up, so the end is no surprise\n• Results over weeks and months, by area and by goal\n• A sign before bedtime, with the few things you want to do first\n• The first minutes after you wake up without your apps, or without the whole phone\n• What a small thing adds up to in a year, each time it asks\n• NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n• One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n• Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n• No internet permission, no trackers: your data stays on your phone\n• Free, with everything in it\n• No account, no ads, no subscription\n• It can't read your screen. Only if you want to block websites, it sees the address bar of your browser\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. Blocking single websites needs \"Accessibility\" as well. That is optional, off at first, and only works in browsers. It can't block only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n",
+          "es-ES": "La mayoría de los bloqueadores solo dicen que no. Instead te propone algo mejor.\n\nEscribe lo que preferirías hacer, elige las apps que se comen tu día y cuánto tiempo les das. Cuando se acaba el tiempo, aparece un pingüino y te propone una de tus propias ideas: leer diez páginas, estirar la espalda, llamar a un amigo. La app aprende cuál te aleja de verdad del teléfono.\n\nQUÉ HACE\n• Un límite diario común para las apps que elijas, minutos propios para cada una o bloqueo total\n• Pregunta “¿Cuánto tiempo?” cuando abres una y la cierra después\n• También sitios web sueltos, si lo activas: bloquea uno y conserva el resto del navegador\n• Tus propios horarios fijos para cada día de la semana\n• Un límite para todo el teléfono. Llamadas, mensajes, mapas, reloj y ajustes siempre se abren\n• El mar sube sobre la app antes de que se acabe el tiempo, para que el final no te sorprenda\n• Resultados por semanas y meses, por área y por meta\n• Un aviso antes de dormir, con las pocas cosas que quieres hacer antes\n• Los primeros minutos después de despertarte sin tus apps, o sin el teléfono\n• Lo que una cosa pequeña suma en un año, cada vez que pregunta\n• Stickers NFC, si quieres: pega uno en tu libro o en tu esterilla, y al tocarlo empieza la actividad\n• Otro sticker donde cargas el teléfono: tócalo por la noche, y las apps elegidas siguen cerradas hasta que te levantes\n• Las reglas más suaves empiezan mañana. Si no puede esperar, mantén pulsado un botón cinco segundos\n\nPRIVADA\n• Sin permiso de internet, sin rastreadores: tus datos se quedan en tu teléfono\n• Gratis, con todo incluido\n• Sin cuenta, sin anuncios, sin suscripción\n• No puede leer tu pantalla. Solo si quieres bloquear sitios web, ve la barra de direcciones de tu navegador\n\nQUÉ NECESITA\n“Acceso al uso” para ver qué app está abierta y “Mostrar sobre otras apps” para intervenir. Para bloquear sitios web sueltos necesita también “Accesibilidad”. Es opcional, al principio está apagado y solo funciona en navegadores. No puede bloquear solo una parte de una app.\n\n¿Quieres planificar más? El planificador gratuito de insteadblocker.com/plan (en inglés) puede enviar tus metas a la app. No es necesario.\n",
+          "fr-FR": "La plupart des bloqueurs disent seulement non. Instead te propose mieux.\n\nÉcris ce que tu préférerais faire, choisis les applis qui dévorent ta journée et le temps que tu leur laisses. Quand le temps est écoulé, un pingouin s’interpose et te propose une de tes idées : lire dix pages, t’étirer le dos, appeler un ami. L’appli apprend ce qui t’éloigne vraiment du téléphone.\n\nCE QU’ELLE FAIT\n• Une limite par jour commune aux applis choisies, des minutes propres à chacune, ou un blocage complet\n• Demande « Combien de temps ? » quand tu en ouvres une, et la ferme ensuite\n• Des sites web aussi, si tu l’actives : bloques-en un et garde le reste de ton navigateur\n• Tes propres horaires fixes pour chaque jour de la semaine\n• Une limite pour tout le téléphone. Appels, messages, cartes, horloge et paramètres s’ouvrent toujours\n• La mer monte sur l’appli avant la fin du temps, pour que la fin ne te surprenne pas\n• Des résultats sur des semaines et des mois, par domaine et par objectif\n• Un signe avant le coucher, avec les quelques choses que tu veux faire avant\n• Les premières minutes après le réveil sans tes applis, ou sans le téléphone\n• Ce qu’une petite chose représente en un an, chaque fois qu’elle te pose la question\n• Des stickers NFC, si tu veux : colles-en un sur ton livre ou ton tapis de yoga, et le toucher lance l’activité\n• Un autre sticker là où ton téléphone charge : touche-le le soir, et les applis choisies restent fermées jusqu’à ton lever\n• Les règles plus souples commencent demain. Si ça ne peut pas attendre, maintiens un bouton cinq secondes\n\nPRIVÉE\n• Pas d’autorisation d’accès à Internet, pas de traqueurs : tes données restent sur ton téléphone\n• Gratuite, avec tout dedans\n• Pas de compte, pas de pub, pas d’abonnement\n• Elle ne peut pas lire ton écran. Seulement si tu veux bloquer des sites web, elle voit la barre d’adresse de ton navigateur\n\nCE QU’IL LUI FAUT\nL’accès aux données d’utilisation pour voir quelle appli est ouverte, et l’affichage par-dessus les autres applis pour s’interposer. Pour bloquer des sites web, il lui faut aussi « Accessibilité ». C’est facultatif, désactivé au départ, et ne fonctionne que dans les navigateurs. Elle ne peut pas bloquer seulement une partie d’une appli.\n\nEnvie de planifier plus ? Le planificateur gratuit sur insteadblocker.com/plan (en anglais) peut envoyer tes objectifs à l’appli. Tu n’en as pas besoin.\n",
+          "pt-BR": "A maioria dos bloqueadores só diz não. O Instead sugere algo melhor.\n\nEscreva o que você prefere fazer, escolha os apps que devoram o seu dia e quanto tempo eles têm. Quando o tempo acaba, um pinguim aparece e sugere uma das suas próprias ideias: ler dez páginas, alongar as costas, ligar para um amigo. O app aprende o que realmente tira você do celular.\n\nO QUE ELE FAZ\n• Um limite diário comum para os apps escolhidos, minutos próprios para cada um ou bloqueio total\n• Pergunta “Quanto tempo?” quando você abre um e fecha depois\n• Sites também, se você ativar: bloqueie um e mantenha o resto do navegador\n• Seus próprios horários fixos para cada dia da semana\n• Um limite para o celular inteiro. Ligações, mensagens, mapas, relógio e configurações sempre abrem\n• O mar sobe sobre o app antes de o tempo acabar, para o fim não pegar você de surpresa\n• Resultados por semanas e meses, por área e por meta\n• Um aviso antes de dormir, com as poucas coisas que você quer fazer antes\n• Os primeiros minutos depois de acordar sem os seus apps, ou sem o celular\n• O que uma coisa pequena soma em um ano, cada vez que ele pergunta\n• Adesivos NFC, se quiser: cole um no seu livro ou no tapete de ioga, e um toque começa a atividade\n• Mais um adesivo onde o celular carrega: toque nele à noite, e os apps escolhidos ficam fechados até você levantar\n• Regras mais leves começam amanhã. Se não der para esperar, segure um botão por cinco segundos\n\nPRIVADO\n• Sem permissão de internet, sem rastreadores: seus dados ficam no seu celular\n• Grátis, com tudo incluído\n• Sem conta, sem anúncios, sem assinatura\n• Ele não consegue ler a sua tela. Só se você quiser bloquear sites, ele vê a barra de endereço do seu navegador\n\nDO QUE ELE PRECISA\n“Acesso ao uso” para ver qual app está aberto e “Sobrepor a outros apps” para entrar em ação. Para bloquear sites, ele também precisa de “Acessibilidade”. É opcional, começa desligado e só funciona em navegadores. Ele não consegue bloquear só uma parte de um app.\n\nQuer planejar mais? O planejador gratuito em insteadblocker.com/plan (em inglês) pode enviar suas metas para o app. Você não precisa dele.\n"
         },
         "icon": {
           "en-US": {
@@ -105,16 +113,16 @@
         "preferredSigner": "6588d7808d21199f0b526dfba09d3365991f6e91a75be3eefa506173e4bd889f"
       },
       "versions": {
-        "70473637f4b900dadf2f9bf6e55920a305698dbed838ef7936555d9ea15fe88b": {
-          "added": 1798796952000,
+        "c60284691245f870585cb03b1686031edb09b42838c106bcd78cc5f6d44ff6e6": {
+          "added": 1798814573000,
           "file": {
-            "name": "/com.kopkascanvas.instead_32.apk",
-            "sha256": "70473637f4b900dadf2f9bf6e55920a305698dbed838ef7936555d9ea15fe88b",
-            "size": 382983
+            "name": "/com.kopkascanvas.instead_33.apk",
+            "sha256": "c60284691245f870585cb03b1686031edb09b42838c106bcd78cc5f6d44ff6e6",
+            "size": 447827
           },
           "manifest": {
-            "versionName": "0.31",
-            "versionCode": 32,
+            "versionName": "0.32",
+            "versionCode": 33,
             "usesSdk": {
               "minSdkVersion": 31,
               "targetSdkVersion": 37
