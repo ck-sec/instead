@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798729525000,
+    "timestamp": 1798795580000,
     "version": 20002,
     "name": "Instead.",
     "icon": "icon.png",
@@ -20,16 +20,16 @@
       "categories": [
         "Time"
       ],
-      "suggestedVersionCode": "29",
+      "suggestedVersionCode": "31",
       "license": "Unknown",
       "name": "Instead.",
       "webSite": "https://insteadblocker.com",
-      "added": 1798729523000,
+      "added": 1798795578000,
       "packageName": "com.kopkascanvas.instead",
-      "lastUpdated": 1798729523000,
+      "lastUpdated": 1798795578000,
       "localized": {
         "en-US": {
-          "description": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n\u2022 One daily budget for the apps you choose, or minutes of its own for each app, or block them completely\n\u2022 Asks \"How long?\" when you open one, and closes it after that\n\u2022 Your own fixed hours for each day of the week\n\u2022 A limit for the whole phone. Calls, messages, maps, clock and settings always open\n\u2022 The sea rises over the app before the time is up, so the end is no surprise\n\u2022 Results over weeks and months, by area and by goal\n\u2022 A sign before bedtime, with the few things you want to do first\n\u2022 What a small thing adds up to in a year, each time it asks\n\u2022 NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n\u2022 One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n\u2022 Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n\u2022 No internet permission, no trackers: your data stays on your phone\n\u2022 Free, with everything in it\n\u2022 No account, no ads, no subscription\n\u2022 It can't read your screen\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. That is also why it can't block single websites or only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n",
+          "description": "Most app blockers only say no. Instead offers you something better to do.\n\nType in what you would rather do, choose the apps that eat your day and how much time they get. When the time is up, a penguin steps in and offers one of your own ideas: read ten pages, stretch your back, call a friend. It learns which one really gets you off the phone.\n\nWHAT IT DOES\n\u2022 One daily budget for the apps you choose, or minutes of its own for each app, or block them completely\n\u2022 Asks \"How long?\" when you open one, and closes it after that\n\u2022 Single websites too, if you switch that on: block one and keep the rest of your browser\n\u2022 Your own fixed hours for each day of the week\n\u2022 A limit for the whole phone. Calls, messages, maps, clock and settings always open\n\u2022 The sea rises over the app before the time is up, so the end is no surprise\n\u2022 Results over weeks and months, by area and by goal\n\u2022 A sign before bedtime, with the few things you want to do first\n\u2022 The first minutes after you wake up without your apps, or without the whole phone\n\u2022 What a small thing adds up to in a year, each time it asks\n\u2022 NFC stickers, if you like: put one on your book or yoga mat, and touching it starts the activity\n\u2022 One more sticker for the place where your phone charges: touch it in the evening, and your chosen apps stay closed until you get up\n\u2022 Looser rules start tomorrow. If it can't wait, hold a button for five seconds\n\nPRIVATE\n\u2022 No internet permission, no trackers: your data stays on your phone\n\u2022 Free, with everything in it\n\u2022 No account, no ads, no subscription\n\u2022 It can't read your screen. Only if you want to block websites, it sees the address bar of your browser\n\nWHAT IT NEEDS\n\"Usage access\" to see which app is open, and \"Display over other apps\" to step in front of it. Blocking single websites needs \"Accessibility\" as well. That is optional, off at first, and only works in browsers. It can't block only a part of an app.\n\nWant to plan more? The free planner on insteadblocker.com/plan can send your goals to the app. You don't need it.\n",
           "featureGraphic": "featureGraphic_LMaLzes6m7mqfjTYKAgKzoaHDRvQB_GZsEjCw8nSPD4=.png",
           "icon": "icon_xgZHxC1NpENexdkERAKbd4jBq-TpBUlxBlw5iBDfE-k=.png",
           "name": "Instead. (App blocker)",
@@ -44,7 +44,7 @@
             "8.png"
           ],
           "summary": "Blocks the apps that eat your day and offers your own goals instead. Offline.",
-          "whatsNew": "\u2022 New: a goal can have an open end. The timer counts up until you tap \u201cI\u2019m done\u201d\n\u2022 After a goal you see what you gained, and you can put the phone away or start the next one\n\u2022 The timer has two buttons now: \u201cCancel\u201d and \u201cI\u2019m done\u201d\n"
+          "whatsNew": "\u2022 New: block a single website, like reddit.com, and keep the rest of your browser. It is on the \u201cApps\u201d tab, needs one more switch and is off until you turn it on\n\u2022 A website can share its minutes with your apps, have its own, or stay closed\n"
         }
       }
     }
@@ -52,15 +52,15 @@
   "packages": {
     "com.kopkascanvas.instead": [
       {
-        "added": 1798729523000,
-        "apkName": "com.kopkascanvas.instead_29.apk",
-        "hash": "6e0935ac37201721b322b5698ef44ea51de9ce1495130c42eaa97ac0ea85450f",
+        "added": 1798795578000,
+        "apkName": "com.kopkascanvas.instead_31.apk",
+        "hash": "7c794e28bb85b0d598db6dd1d6c2be43a9b3b5639958ca74a5b731ba1a68075d",
         "hashType": "sha256",
         "minSdkVersion": 31,
         "packageName": "com.kopkascanvas.instead",
         "sig": "9d6fef81cd847022d12de6b55f773d9b",
         "signer": "6588d7808d21199f0b526dfba09d3365991f6e91a75be3eefa506173e4bd889f",
-        "size": 362559,
+        "size": 382919,
         "targetSdkVersion": 37,
         "uses-permission": [
           [
@@ -96,8 +96,8 @@
             null
           ]
         ],
-        "versionCode": 29,
-        "versionName": "0.28"
+        "versionCode": 31,
+        "versionName": "0.30"
       }
     ]
   }
