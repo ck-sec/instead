@@ -14,7 +14,7 @@
       }
     },
     "address": "https://insteadblocker.com/fdroid/repo",
-    "timestamp": 1798795580000,
+    "timestamp": 1798796953000,
     "categories": {
       "Time": {
         "name": {
@@ -26,11 +26,11 @@
   "packages": {
     "com.kopkascanvas.instead": {
       "metadata": {
-        "added": 1798795578000,
+        "added": 1798796952000,
         "categories": [
           "Time"
         ],
-        "lastUpdated": 1798795578000,
+        "lastUpdated": 1798796952000,
         "webSite": "https://insteadblocker.com",
         "featureGraphic": {
           "en-US": {
@@ -105,16 +105,16 @@
         "preferredSigner": "6588d7808d21199f0b526dfba09d3365991f6e91a75be3eefa506173e4bd889f"
       },
       "versions": {
-        "7c794e28bb85b0d598db6dd1d6c2be43a9b3b5639958ca74a5b731ba1a68075d": {
-          "added": 1798795578000,
+        "70473637f4b900dadf2f9bf6e55920a305698dbed838ef7936555d9ea15fe88b": {
+          "added": 1798796952000,
           "file": {
-            "name": "/com.kopkascanvas.instead_31.apk",
-            "sha256": "7c794e28bb85b0d598db6dd1d6c2be43a9b3b5639958ca74a5b731ba1a68075d",
-            "size": 382919
+            "name": "/com.kopkascanvas.instead_32.apk",
+            "sha256": "70473637f4b900dadf2f9bf6e55920a305698dbed838ef7936555d9ea15fe88b",
+            "size": 382983
           },
           "manifest": {
-            "versionName": "0.30",
-            "versionCode": 31,
+            "versionName": "0.31",
+            "versionCode": 32,
             "usesSdk": {
               "minSdkVersion": 31,
               "targetSdkVersion": 37
